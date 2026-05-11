@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP Bootstrap - Site Vitrine</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="bi bi-code-slash"></i> MonSite TP
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#accueil">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#equipe">Équipe</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <header id="accueil" class="bg-dark text-white py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">Bienvenue sur notre site</h1>
+                    <p class="lead mb-4">Ce site a été entièrement réalisé avec Bootstrap 5 dans le cadre d'un TP. Découvrez les fonctionnalités du framework !</p>
+                    <div class="d-flex gap-3">
+                        <a href="#services" class="btn btn-primary btn-lg">
+                            <i class="bi bi-arrow-down-circle"></i> Découvrir
+                        </a>
+                        <a href="#contact" class="btn btn-outline-light btn-lg">
+                            <i class="bi bi-envelope"></i> Contact
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center mt-4 mt-lg-0">
+                    <img src="https://via.placeholder.com/500x300/6c757d/ffffff?text=Image+Placeholder" 
+                         class="img-fluid rounded shadow" alt="Image placeholder">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    
+    <section id="services" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Nos Services</h2>
+                <p class="lead text-muted">Ce que nous proposons</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center p-4">
+                            <i class="bi bi-laptop display-1 text-primary mb-3"></i>
+                            <h3 class="card-title h4">Développement Web</h3>
+                            <p class="card-text text-muted">Création de sites web modernes et responsives avec les dernières technologies.</p>
+                            <a href="#" class="btn btn-outline-primary">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center p-4">
+                            <i class="bi bi-phone display-1 text-primary mb-3"></i>
+                            <h3 class="card-title h4">Applications Mobiles</h3>
+                            <p class="card-text text-muted">Développement d'applications mobiles performantes pour iOS et Android.</p>
+                            <a href="#" class="btn btn-outline-primary">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center p-4">
+                            <i class="bi bi-graph-up display-1 text-primary mb-3"></i>
+                            <h3 class="card-title h4">SEO & Marketing</h3>
+                            <p class="card-text text-muted">Optimisation du référencement et stratégies de marketing digital.</p>
+                            <a href="#" class="btn btn-outline-primary">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="equipe" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Notre Équipe</h2>
+                <p class="lead text-muted">Les personnes derrière le projet</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4 col-lg-3">
+                    <div class="card shadow-sm text-center">
+                        <img src="https://via.placeholder.com/200x200/0d6efd/ffffff?text=Photo" 
+                             class="card-img-top rounded-circle mx-auto mt-4" 
+                             style="width: 150px; height: 150px; object-fit: cover;" 
+                             alt="Membre équipe">
+                        <div class="card-body">
+                            <h5 class="card-title">Claudine Binga</h5>
+                            <p class="text-muted">Développeuse Full Stack</p>
+                            <div class="d-flex justify-content-center gap-2">
+                                <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-linkedin"></i></a>
+                                <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-github"></i></a>
+                                <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="card shadow-sm text-center">
+                        <img src="https://via.placeholder.com/200x200/0d6efd/ffffff?text=Photo" 
+                             class="card-img-top rounded-circle mx-auto mt-4" 
+                             style="width: 150px; height: 150px; object-fit: cover;" 
+                             alt="Membre équipe">
+                        <div class="card-body">
+                            <h5 class="card-title">Claude Binga</h5>
+                            <p class="text-muted">Designer UX/UI</p>
+                            <div class="d-flex justify-content-center gap-2">
+                                <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-linkedin"></i></a>
+                                <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-behance"></i></a>
+                                <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-dribbble"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="card shadow-sm text-center">
+                        <img src="https://via.placeholder.com/200x200/0d6efd/ffffff?text=Photo" 
+                             class="card-img-top rounded-circle mx-auto mt-4" 
+                             style="width: 150px; height: 150px; object-fit: cover;" 
+                             alt="Membre équipe">
+                        <div class="card-body">
+                            <h5 class="card-title">Eunice Binga</h5>
+                            <p class="text-muted">Chef de Projet</p>
+                            <div class="d-flex justify-content-center gap-2">
+                                <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-linkedin"></i></a>
+                                <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Questions Fréquentes</h2>
+                <p class="lead text-muted">Les réponses à vos questions</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    Qu'est-ce que Bootstrap ?
+                                </button>
+                            </h3>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Bootstrap est un framework CSS développé par Twitter. Il permet de créer des sites web responsives rapidement grâce à son système de grille et ses composants prêts à l'emploi.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    Comment utiliser la grille Bootstrap ?
+                                </button>
+                            </h3>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    La grille Bootstrap utilise un système de 12 colonnes. Vous pouvez créer des mises en page responsives avec les classes <code>.container</code>, <code>.row</code> et <code>.col-*</code>.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Bootstrap est-il gratuit ?
+                                </button>
+                            </h3>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Oui, Bootstrap est entièrement gratuit et open source. Vous pouvez l'utiliser dans vos projets personnels et commerciaux sans aucune restriction.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Contactez-nous</h2>
+                <p class="lead text-muted">Nous sommes à votre écoute</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card shadow">
+                        <div class="card-body p-4">
+                            <form>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="prenom" class="form-label">Prénom</label>
+                                        <input type="text" class="form-control" id="prenom" placeholder="Votre prénom" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="nom" class="form-label">Nom</label>
+                                        <input type="text" class="form-control" id="nom" placeholder="Votre nom" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="email" class="form-label">Email</label>
+                                        <input type="email" class="form-control" id="email" placeholder="votre@email.com" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="sujet" class="form-label">Sujet</label>
+                                        <select class="form-select" id="sujet">
+                                            <option selected>Sélectionnez un sujet...</option>
+                                            <option value="1">Développement Web</option>
+                                            <option value="2">Application Mobile</option>
+                                            <option value="3">SEO & Marketing</option>
+                                            <option value="4">Autre</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="message" class="form-label">Message</label>
+                                        <textarea class="form-control" id="message" rows="5" placeholder="Votre message..." required></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="newsletter">
+                                            <label class="form-check-label" for="newsletter">
+                                                Je souhaite recevoir la newsletter
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-primary btn-lg w-100">
+                                            <i class="bi bi-send"></i> Envoyer le message
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="py-5 bg-primary text-white">
+        <div class="container py-5">
+            <div class="row text-center g-4">
+                <div class="col-md-3 col-6">
+                    <h3 class="display-4 fw-bold">150+</h3>
+                    <p class="lead">Clients satisfaits</p>
+                </div>
+                <div class="col-md-3 col-6">
+                    <h3 class="display-4 fw-bold">250+</h3>
+                    <p class="lead">Projets réalisés</p>
+                </div>
+                <div class="col-md-3 col-6">
+                    <h3 class="display-4 fw-bold">15</h3>
+                    <p class="lead">Années d'expérience</p>
+                </div>
+                <div class="col-md-3 col-6">
+                    <h3 class="display-4 fw-bold">24/7</h3>
+                    <p class="lead">Support client</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <h5 class="fw-bold">
+                        <i class="bi bi-code-slash"></i> MonSite TP
+                    </h5>
+                    <p class="text-muted">Site réalisé avec Bootstrap 5 dans le cadre d'un TP.</p>
+                </div>
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <h5 class="fw-bold">Liens rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#accueil" class="text-muted text-decoration-none">Accueil</a></li>
+                        <li><a href="#services" class="text-muted text-decoration-none">Services</a></li>
+                        <li><a href="#equipe" class="text-muted text-decoration-none">Équipe</a></li>
+                        <li><a href="#contact" class="text-muted text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold">Suivez-nous</h5>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white fs-4"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-3 border-secondary">
+            <div class="text-center text-muted">
+                <small>&copy; 2024 MonSite TP. Tous droits réservés. Fait avec <i class="bi bi-heart-fill text-danger"></i> et Bootstrap</small>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
